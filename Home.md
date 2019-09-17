@@ -58,6 +58,6 @@ Dim prog_ReportCls As New Progress(Of BackBlazeSDK.ReportStatus)(Sub(ReportClass
                    ProgressBar1.Value = CInt(ReportClass.ProgressPercentage)
                    Label2.Text = If(CStr(ReportClass.TextStatus)
                    End Sub)
-Dim fle = Await cLENT.Upload(frm.FileName, UploadTypes.FilePath, "xxxxxxxxx", IO.Path.GetFileName(frm.FileName), prog_ReportCls , Nothing, UploadCancellationToken.Token)
+Dim fle = Await cLENT.Upload(frm.FileName, UploadTypes.FilePath, "xxxxxxxxx", IO.Path.GetFileName(frm.FileName),"FileHashSHA1", prog_ReportCls , Nothing, UploadCancellationToken.Token)
 DataGridView1.Rows.Add(fle.fileName, fle.fileId, fle.contentType, fle.CreatedDate,(fle.Size))
 ```
