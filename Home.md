@@ -7,12 +7,13 @@
 
 **Features**
 
-* Assemblies for .NET 4.5.2 and .NET Standard 2.0 and .NET Core 2.1
-* Just one external reference (Newtonsoft.Json)
-* Easy installation using NuGet
-* Upload/Download tracking support
-* Proxy Support
-* Upload/Download cancellation support
+- [x] Assemblies for .NET 4.5.2 and .NET Standard 2.0 and .NET Core 2.1
+- [x] Just one external reference (Newtonsoft.Json)
+- [x] Easy installation using NuGet
+- [x] Upload/Download tracking support
+- [x] Proxy Support
+- [x] Upload/Download cancellation support
+- [ ] Support Upload/Download pause/resume 
 
 # Functions:
 * ListBuckets
