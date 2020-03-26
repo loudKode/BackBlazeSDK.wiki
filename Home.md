@@ -1,12 +1,12 @@
-## BackBlazeSDK ##
+## BackBlazeSDK
 
 `Download:`[https://github.com/loudKode/BackBlazeSDK/releases](https://github.com/loudKode/BackBlazeSDK/releases)<br>
+`Help:`[https://github.com/loudKode/BackBlazeSDK/wiki](https://github.com/loudKode/BackBlazeSDK/wiki)<br>
 `NuGet:`
 [![NuGet](https://img.shields.io/nuget/v/DeQmaTech.BackBlazeSDK.svg?style=flat-square&logo=nuget)](https://www.nuget.org/packages/DeQmaTech.BackBlazeSDK)<br>
 
 
 **Features**
-
 - [x] Assemblies for .NET 4.5.2 and .NET Standard 2.0 and .NET Core 2.1
 - [x] Just one external reference (Newtonsoft.Json)
 - [x] Easy installation using NuGet
@@ -15,21 +15,21 @@
 - [x] Upload/Download cancellation support
 - [ ] Support Upload/Download pause/resume 
 
-# Functions:
-* ListBuckets
-* List
-* Upload
-* FileMetadata
-* DeleteBucket
-* CreateBucket
-* CopyFile
-* DeleteFile
-* UpdateBucket
-* PublicBucket_DownloadFile
-* PublicBucket_DownloadFileAsStream
-* PrivateBucket_DownloadFile
-* PrivateBucket_DownloadFileAsStream
-* PublicBucket_GetDirectUrl
+# List of functions:
+> * ListBuckets
+> * List
+> * Upload
+> * FileMetadata
+> * DeleteBucket
+> * CreateBucket
+> * CopyFile
+> * DeleteFile
+> * UpdateBucket
+> * PublicBucket_DownloadFile
+> * PublicBucket_DownloadFileAsStream
+> * PrivateBucket_DownloadFile
+> * PrivateBucket_DownloadFileAsStream
+> * PublicBucket_GetDirectUrl
 
 
 # Example:
