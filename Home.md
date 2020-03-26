@@ -6,7 +6,7 @@
 [![NuGet](https://img.shields.io/nuget/v/DeQmaTech.BackBlazeSDK.svg?style=flat-square&logo=nuget)](https://www.nuget.org/packages/DeQmaTech.BackBlazeSDK)<br>
 
 
-**Features**
+# Features
 - [x] Assemblies for .NET 4.5.2 and .NET Standard 2.0 and .NET Core 2.1
 - [x] Just one external reference (Newtonsoft.Json)
 - [x] Easy installation using NuGet
